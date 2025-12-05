@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raviranjan Kumar</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-theme="dark">
+    <!-- =============== HEADER =============== -->
+    <header class="glass header">
+        <div class="header-inner">
+            <!-- Logo -->
+            <a href="#hero" class="brand">
+                <!-- Replace with your logo -->
+                <img src="/logo.png" alt="Logo" class="brand-logo">
+                <span class="brand-name">Raviranjan</span>
+            </a>
+
+            <!-- Centered Navigation -->
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right side buttons -->
+            <div class="header-actions">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- Resume Button (Google Drive link) -->
+                <!-- TODO: Replace # with your actual resume link -->
+                <a href="/resume.docx" class="btn btn-outline" target="_blank">
+                    <i class="fa-solid fa-file-lines"></i>
+                    Resume
+                </a>
+
+                <!-- Mobile Menu Icon -->
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =============== MAIN =============== -->
+    <main>
+        <!-- ========== HERO SECTION ========== -->
+        <section id="hero" class="section hero glass">
+            <div class="hero-content">
+                <p class="badge glass-soft">
+                    <i class="fa-solid fa-code"></i>
+                    Computer Science Student
+                </p>
+
+                <h1>
+                    Hi, I'm <span class="highlight">Raviranjan</span>
+                    <br />
+                    <span id="typingText" class="typing"></span>
+                </h1>
+
+                <p class="hero-sub">
+                    I build clean, responsive web apps and solve DSA problems on LeetCode, GFG & Codeforces,
+                    with a focus on modern UI, animations and good coding practices.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="https://portfolio-pv3a.onrender.com" class="btn">
+                        Our Code Compiler
+                    </a>
+                    <a href="#projects" class="btn btn-ghost">
+                        View Project
+                    </a>
+                    <a href="#contact" class="btn btn-ghost">
+                        Contact Me
+                    </a>
+                </div>
+
+                <!-- Platform Badges -->
+                <div class="platforms">
+
+                    <a href="https://drive.google.com/file/d/1ZVp15icLF037MiEz0TPguwGOq4SU878R/view?usp=share_link"
+                        target="_blank" class="platform-badge glass-soft">
+                        <i class="fa-brands fa-google"></i> Google Drive (Resume)</a>
+
+
+                    <!-- TODO: Replace USERNAME placeholders with your actual usernames -->
+                    <a href="https://github.com/raviranjankrmaurya" target="_blank" class="platform-badge glass-soft">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="https://leetcode.com/raviranjanmaurya" target="_blank" class="platform-badge glass-soft">
+                        <i class="fa-solid fa-code"></i> LeetCode
+                    </a>
+                    <a href="https://auth.geeksforgeeks.org/user/raviranjankrmaurya" target="_blank"
+                        class="platform-badge glass-soft">
+                        <i class="fa-solid fa-brain"></i> GFG
+                    </a>
+                    <a href="https://codeforces.com/profile/raviranjankrmaurya" target="_blank"
+                        class="platform-badge glass-soft">
+                        <i class="fa-solid fa-bolt"></i> Codeforces
+                    </a>
+                </div>
+            </div>
+
+            <!-- Animated Image -->
+            <div class="hero-image-wrapper">
+                <div class="hero-image glass-soft float-animation">
+                    <!-- Replace with your photo -->
+                    <img src="/logo.png" alt="Profile" />
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT SECTION ========== -->
+        <section id="about" class="section glass reveal">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Who I am & what I do</p>
+            </div>
+            <div class="about-grid">
+                <p>
+                    I'm a passionate <strong>Computer Science student</strong> who loves
+                    building projects in <strong>Web Development</strong>, exploring
+                    <strong>DSA & Algorithms</strong>, and trying out modern tech like
+                    Flutter, Android and backend development.
+                </p>
+
+                <ul class="about-list">
+                    <li><strong>Current Focus:</strong> DSA + Full-Stack Development</li>
+                    <li><strong>Interest:</strong> Problem Solving, UI/UX, System Design</li>
+                    <li><strong>Goal:</strong> SDE / Android / Web Developer role</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========== RESUME SECTION ========== -->
+        <section id="resume" class="section glass reveal">
+            <div class="section-header">
+                <h2>Resume</h2>
+                <p>Education & Experience</p>
+            </div>
+
+            <div class="resume-grid">
+                <div class="resume-card glass-soft">
+                    <h3>Education</h3>
+                    <ul>
+                        <li>
+                            <span class="tag">10th (BSEB)</span>
+                            <h4>Kapil Dev Rai H/S Ulwanchh Rohtas</h4>
+                            <p>2020 – 2021</p>
+                        </li>
+
+                        <li>
+                            <span class="tag">12th (Science)</span>
+                            <h4>Patel Coll,R.B.Nagar Bikramgang,Rohtas</h4>
+                            <p>2022 – 2023</p>
+                        </li>
+
+                        <li>
+                            <span class="tag">ADCA</span>
+                            <h4>P-Tech Education</h4>
+                            <p>2023 – 2024</p>
+                        </li>
+
+                        <li>
+                            <span class="tag">BCA</span>
+                            <h4>GNIOT Instute Of Professional Studies</h4>
+                            <p>2024 – 2027</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="resume-card glass-soft">
+                    <h3>Experience / Internships</h3>
+                    <ul>
+                        <li>
+                            <span class="tag">Intern</span>
+                            <h4>Frontend / Backend Projects</h4>
+                            <p>Built full-stack apps, REST APIs, and responsive UI layouts.</p>
+                        </li>
+                        <li>
+                            <span class="tag">Open Source</span>
+                            <h4>GitHub Contributions</h4>
+                            <p>Contributed to beginner-friendly repositories & mini tools.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS SECTION ========== -->
+        <section id="projects" class="section glass reveal">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <p>Some of my featured work</p>
+            </div>
+
+            <div class="card-grid">
+                <article class="card glass-soft">
+                    <h3>Online Code Runner</h3>
+                    <p>
+                        Web-based code editor for C, C++, Java, Python integrated with
+                        online compiler API (Judge0 / similar).
+                    </p>
+                    <div class="card-tags">
+                        <span>C++</span><span>Java</span><span>API</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://portfolio-pv3a.onrender.com/" target="_blank" class="btn"><i class="fa-solid fa-link"></i> Live</a>
+                        <a href="https://github.com/raviranjankrmaurya/portfolio" target="_blank" class="btn-download"><i class="fa-brands fa-github"></i> Code</a>
+                    </div>
+                </article>
+
+                <article class="card glass-soft">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        Responsive portfolio with glassmorphism, animations, and dark/light mode.
+                    </p>
+                    <div class="card-tags">
+                        <span>HTML</span><span>CSS</span><span>JS</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="#" target="_blank" class="btn-download"><i class="fa-brands fa-github"></i> Code</a>
+                    </div>
+                </article>
+
+                <article class="card glass-soft">
+                    <h3>DSA Visualizer</h3>
+                    <p>
+                        Visualize sorting and searching algorithms with animations.
+                    </p>
+                    <div class="card-tags">
+                        <span>DSA</span><span>JavaScript</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="#" target="_blank" class="btn-download"><i class="fa-brands fa-github"></i> Code</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS & LANGUAGES SECTION ========== -->
+        <section id="skills" class="section glass reveal">
+            <div class="section-header">
+                <h2>Skills & Programming Languages</h2>
+                <p>Tech stack I use regularly</p>
+            </div>
+
+            <div class="skills-layout">
+                <!-- LEFT: SKILLS -->
+                <div class="skills-card glass-soft">
+                    <h3>Skills</h3>
+                    <ul class="skills-list">
+                        <li>Data Structures & Algorithms (Arrays, Trees, Graphs, DP)</li>
+                        <li>Object Oriented Programming (OOPs)</li>
+                        <li>Problem Solving & Competitive Programming</li>
+                        <li>Web Development (Frontend basics)</li>
+                        <li>Version Control (Git & GitHub)</li>
+                        <li>Basic DBMS & OS concepts</li>
+                    </ul>
+                </div>
+
+                <!-- RIGHT: PROGRAMMING LANGUAGES WITH LOGOS + PROGRESS + DOWNLOAD -->
+                <div class="languages-card glass-soft">
+                    <h3>Programming Languages & Tech</h3>
+                    <div class="languages-grid">
+                        <!-- C -->
+                        <div class="lang-item"
+                            data-tooltip="Good for building strong programming basics & memory concepts.">
+                            <div class="lang-main">
+                                <div class="lang-logo">
+                                    <!-- Replace with your C logo -->
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/C_Programming_Language.svg" alt="C Language Logo">
+                                </div>
+                                <div class="lang-text">
+                                    <span class="lang-name">C</span>
+                                    <p class="lang-desc">Pointers, arrays, memory basics.</p>
+                                </div>
+                            </div>
+                            <div class="lang-progress">
+                                <div class="lang-progress-bar">
+                                    <span style="width: 75%;"></span>
+                                </div>
+                                <span class="lang-progress-value">75%</span>
+                            </div>
+                            <!-- Download button for C codes -->
+                            <!-- TODO: point to your real C zip/download file -->
+                            <a href="downloads/c-codes.zip" class="btn-download" download>
+                                <i class="fa-solid fa-download"></i> Download C Codes
+                            </a>
+                        </div>
+
+                        <!-- C++ -->
+                        <div class="lang-item" data-tooltip="Primary DSA & Competitive Programming language.">
+                            <div class="lang-main">
+                                <div class="lang-logo">
+                                    <!-- Replace with your C++ logo -->
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" alt="C++ Logo">
+                                </div>
+                                <div class="lang-text">
+                                    <span class="lang-name">C++</span>
+                                    <p class="lang-desc">STL, OOP, DSA, CP problems.</p>
+                                </div>
+                            </div>
+                            <div class="lang-progress">
+                                <div class="lang-progress-bar">
+                                    <span style="width: 85%;"></span>
+                                </div>
+                                <span class="lang-progress-value">85%</span>
+                            </div>
+                            <a href="downloads/cpp-codes.zip" class="btn-download" download>
+                                <i class="fa-solid fa-download"></i> Download C++ Codes
+                            </a>
+                        </div>
+
+                        <!-- Java -->
+                        <div class="lang-item" data-tooltip="Great for OOP, backend & Android development.">
+                            <div class="lang-main">
+                                <div class="lang-logo">
+                                    <!-- Replace with your Java logo -->
+                                    <img src="https://www.svgrepo.com/show/452234/java.svg" alt="Java Logo">
+                                </div>
+                                <div class="lang-text">
+                                    <span class="lang-name">Java</span>
+                                    <p class="lang-desc">OOP, DSA, backend / Android basics.</p>
+                                </div>
+                            </div>
+                            <div class="lang-progress">
+                                <div class="lang-progress-bar">
+                                    <span style="width: 80%;"></span>
+                                </div>
+                                <span class="lang-progress-value">80%</span>
+                            </div>
+                            <a href="downloads/java-codes.zip" class="btn-download" download>
+                                <i class="fa-solid fa-download"></i> Download Java Codes
+                            </a>
+                        </div>
+
+                        <!-- Python -->
+                        <div class="lang-item" data-tooltip="Fast scripting, automation and problem solving.">
+                            <div class="lang-main">
+                                <div class="lang-logo">
+                                    <!-- Replace with your Python logo -->
+                                    <img src="https://www.svgrepo.com/show/452091/python.svg" alt="Python Logo">
+                                </div>
+                                <div class="lang-text">
+                                    <span class="lang-name">Python</span>
+                                    <p class="lang-desc">Scripts, automation, quick problem solving.</p>
+                                </div>
+                            </div>
+                            <div class="lang-progress">
+                                <div class="lang-progress-bar">
+                                    <span style="width: 70%;"></span>
+                                </div>
+                                <span class="lang-progress-value">70%</span>
+                            </div>
+                            <a href="downloads/python-codes.zip" class="btn-download" download>
+                                <i class="fa-solid fa-download"></i> Download Python Codes
+                            </a>
+                        </div>
+
+                        <div class="lang-item"
+                            data-tooltip="Core web stack for building responsive UI and interactions.">
+                            <div class="lang-main">
+                                <div class="lang-logo lang-logo-stack">
+                                    <!-- You can use three small logos or one combined -->
+                                    <img src="https://www.svgrepo.com/show/535314/code.svg" alt="HTML Logo">
+                                    <!-- <img src="assets/css-logo.png" alt="CSS Logo">
+                                    <img src="assets/js-logo.png" alt="JavaScript Logo"> -->
+                                </div>
+                                <div class="lang-text">
+                                    <span class="lang-name">HTML • CSS • JS</span>
+                                    <p class="lang-desc">Responsive layout, styling, interactivity.</p>
+                                </div>
+                            </div>
+                            <div class="lang-progress">
+                                <div class="lang-progress-bar">
+                                    <span style="width: 78%;"></span>
+                                </div>
+                                <span class="lang-progress-value">78%</span>
+                            </div>
+                            <a href="downloads/web-projects.zip" class="btn-download" download>
+                                <i class="fa-solid fa-download"></i> Download Web Projects
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CERTIFICATES ========== -->
+        <section id="certificates" class="section glass reveal">
+            <div class="section-header">
+                <h2>Certificates</h2>
+                <p>Proof of learning & achievements</p>
+            </div>
+
+            <div class="card-grid">
+                <article class="card glass-soft">
+                    <h3>DSA in C++</h3>
+                    <p>From: Coding Platform / College</p>
+                    <a href="#" class="btn-download">View Certificate</a>
+                </article>
+
+                <article class="card glass-soft">
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, JavaScript Course</p>
+                    <a href="#" class="btn-download">View Certificate</a>
+                </article>
+
+                <article class="card glass-soft">
+                    <h3>Java Programming</h3>
+                    <p>Java basics + OOP</p>
+                    <a href="#" class="btn-download">View Certificate</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== PROBLEM SOLVING (LEETCODE, GFG, GITHUB, CF) ========== -->
+        <section id="ps" class="section glass reveal">
+            <div class="section-header">
+                <h2>Problem Solving & Competitive Programming</h2>
+                <p>LeetCode, GFG, GitHub, Codeforces, etc.</p>
+            </div>
+
+            <div class="ps-grid">
+                <div class="ps-card glass-soft">
+                    <h3><i class="fa-solid fa-code"></i> LeetCode</h3>
+                    <p>Daily DSA practice with focus on arrays, trees, DP & graphs.</p>
+                    <a href="https://leetcode.com/raviranjanmaurya" target="_blank" class="btn-download">
+                        Go to LeetCode Profile
+                    </a>
+                </div>
+
+                <div class="ps-card glass-soft">
+                    <h3><i class="fa-solid fa-brain"></i> GeeksforGeeks</h3>
+                    <p>Concepts, notes and practice problems with editorial solutions.</p>
+                    <a href="https://auth.geeksforgeeks.org/user/raviranjankrmaurya" target="_blank"
+                        class="btn-download">
+                        Go to GFG Profile
+                    </a>
+                </div>
+
+                <div class="ps-card glass-soft">
+                    <h3><i class="fa-brands fa-github"></i> GitHub</h3>
+                    <p>Projects, notes, templates and experiments.</p>
+                    <a href="https://github.com/raviranjankrmaurya" target="_blank" class="btn-download">
+                        Go to GitHub Profile
+                    </a>
+                </div>
+
+                <div class="ps-card glass-soft">
+                    <h3><i class="fa-solid fa-bolt"></i> Codeforces</h3>
+                    <p>Competitive programming contests & problemset practice.</p>
+                    <a href="https://codeforces.com/profile/raviranjankrmaurya" target="_blank" class="btn-download">
+                        Go to Codeforces Profile
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="section glass reveal">
+            <div class="section-header">
+                <h2>Contact</h2>
+                <p>Let’s build something together</p>
+            </div>
+
+            <div class="contact-grid">
+                <form class="contact-form glass-soft" action="https://api.web3forms.com/submit" method="POST">
+
+                    <input type="hidden" name="access_key" value="4fb8dacc-d261-4045-bf95-d6042a1fd182">
+
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" placeholder="Your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="your@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Write your message..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+
+                <div class="contact-info glass-soft">
+                    <h3>Connect with me</h3>
+                    <p>You can also reach me through these platforms:</p>
+                    <ul class="contact-links">
+                        <li>
+                            <i class="fa-brands fa-github"></i>
+                            <a href="https://github.com/raviranjankrmaurya" target="_blank">GitHub</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-code"></i>
+                            <a href="https://leetcode.com/raviranjanmaurya" target="_blank">LeetCode</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-brain"></i>
+                            <a href="https://auth.geeksforgeeks.org/user/raviranjankrmaurya"
+                                target="_blank">GeeksforGeeks</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-bolt"></i>
+                            <a href="https://codeforces.com/profile/raviranjankrmaurya" target="_blank">Codeforces</a>
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-google"></i>
+                            <a href="https://drive.google.com/file/d/1ZVp15icLF037MiEz0TPguwGOq4SU878R/view?usp=share_link" target="_blank">Google Drive (Resume)</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =============== FOOTER =============== -->
+    <footer class="footer glass-soft">
+        <p>© <span id="year"></span> Raviranjan Kumar</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
